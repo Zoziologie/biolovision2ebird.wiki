@@ -12,5 +12,10 @@ Get familiar with this page, you'll see it often!
 
 ![image](https://user-images.githubusercontent.com/7571260/211102908-324066df-616a-4bea-895a-59dcbf7e7b0e.png)
 
-eBird often takes several days (up to a week) to process your data. There is nothing you can do, just be patient. 
+eBird often takes several days (up to a week) to process your data. There is nothing you can do, just be patient and go check from time to time the [my import page](https://ebird.org/import/status/all.htm).
 
+
+## German tutorial
+
+A nice demonstration of how to use biolovision2eBird made by Leo Sabotta (thanks!)
+https://www.youtube.com/watch?v=0rnupxALMoc
