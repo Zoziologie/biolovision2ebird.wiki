@@ -23,5 +23,5 @@ Solution: [Edit location of the checklist and merge to the hotspot](https://supp
 
 ## German tutorial
 
-A nice demonstration of how to use biolovision2eBird made by Lukas Sabotta (thanks!)
+A nice demonstration of how to use biolovision2eBird made by Lukas Sobotta (thanks!)
 https://www.youtube.com/watch?v=0rnupxALMoc
