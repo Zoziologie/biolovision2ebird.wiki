@@ -15,11 +15,13 @@ Get familiar with this page, you'll see it often!
 eBird often takes several days (up to a week) to process your data. There is nothing you can do, just be patient and go check from time to time the [my import page](https://ebird.org/import/status/all.htm).
 
 ## Location not attached to the hotspot
+
 Even after selecting correctly the hotspot on the biolovision2eBird interface, once imported, the checklist location is not attached to the hotspot. The name and GPS location are the same as the hotspot, but there is no link on the checklist. 
+
 This is a known problem which I have no solution. I have tried rounding the GPS location, changing the name... the matching happening at the import is a blackbox and I don't know why it's not working.
-Solution: Edit location of the checklist and merge to the hotspot. The [Zoziologie chrome extension](https://github.com/Zoziologie/Zoziologie-Chrome-Extension) adds a link to the  mylocation page directly from the checklist which can be useful to edit multiple checklists at the same time.
+Solution: [Edit location of the checklist and merge to the hotspot](https://support.ebird.org/en/support/solutions/articles/48000850891-choosing-and-managing-locations-in-ebird#anchorMergeLocation). The [Zoziologie chrome extension](https://github.com/Zoziologie/Zoziologie-Chrome-Extension) adds a link to the  mylocation page directly from the checklist which can be useful to edit multiple checklists at the same time.
 
 ## German tutorial
 
-A nice demonstration of how to use biolovision2eBird made by Leo Sabotta (thanks!)
+A nice demonstration of how to use biolovision2eBird made by Lukas Sabotta (thanks!)
 https://www.youtube.com/watch?v=0rnupxALMoc
