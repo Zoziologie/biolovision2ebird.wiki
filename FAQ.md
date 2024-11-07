@@ -21,6 +21,15 @@ Even after selecting correctly the hotspot on the biolovision2eBird interface, o
 This is a known problem which I have no solution. I have tried rounding the GPS location, changing the name... the matching happening at the import is a blackbox and I don't know why it's not working.
 Solution: [Edit location of the checklist and merge to the hotspot](https://support.ebird.org/en/support/solutions/articles/48000850891-choosing-and-managing-locations-in-ebird#anchorMergeLocation). The [Zoziologie chrome extension](https://github.com/Zoziologie/Zoziologie-Chrome-Extension) adds a link to the  mylocation page directly from the checklist which can be useful to edit multiple checklists at the same time.
 
+## Make multiple checklist "ready-for-export"
+
+A manual checking of each checklists is highly recommended! In particular, adding observer number to make the checklist from "historical" to "traveling/stationary" is making a huge difference in its impact to model species distributions. 
+However, in some case, you might have good reasons to want to do this "ready for export" for all checklists. In this case, you need to enter the following command in the [browser console](https://www.google.com/search?q=open+browser+console):
+
+```js
+app.$children[0].forms.forEach((card) => {card.exportable = true;});
+```
+
 ## German tutorial
 
 A nice demonstration of how to use biolovision2eBird made by Lukas Sobotta (thanks!)
