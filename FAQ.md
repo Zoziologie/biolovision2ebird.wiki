@@ -32,5 +32,6 @@ app.$children[0].forms.forEach((card) => {card.exportable = true;});
 
 ## German tutorial
 
-A nice demonstration of how to use biolovision2eBird made by Lukas Sobotta (thanks!)
-https://www.youtube.com/watch?v=0rnupxALMoc
+A nice demonstration of how to use biolovision2eBird made by [@lukassobotta6257](https://www.youtube.com/@lukassobotta6257)
+
+[![image](https://github.com/user-attachments/assets/7e30e56e-4ea2-40f1-9f07-f901e9f48ef5)](https://www.youtube.com/watch?v=d9JmbH7uVBE)
